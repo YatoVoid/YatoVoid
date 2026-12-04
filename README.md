@@ -17,6 +17,9 @@ A few to start with:
 - [ForsakeAI](https://yatovoid.github.io/forsakeai/): marks the phrases that make text
   read as machine-written and rewrites them with a small model on your own graphics card.
   [source](https://github.com/YatoVoid/forsakeai)
+- [Mikotoba](https://yatovoid.github.io/mikotoba/): learn Japanese from zero while
+  memorizing scripture in English and Japanese. Works offline, no account.
+  [source](https://github.com/YatoVoid/mikotoba)
 - [lumen](https://yatovoid.github.io/lumen/): real-time OpenGL shaders with HDR bloom,
   driven from HolyC. [source](https://github.com/YatoVoid/holyc-opengl-shaders)
 - [Ossuary](https://yatovoid.itch.io/ossuary-holyc): a first-person horror prototype
