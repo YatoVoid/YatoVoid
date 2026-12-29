@@ -14,6 +14,8 @@ A few to start with:
   [source](https://github.com/YatoVoid/FullHearts)
 - [The Quiet Courier](https://quietcourier.com): a daily newspaper for Kindle and Kobo,
   laid out like an early-1900s broadsheet. [source](https://github.com/YatoVoid/quiet-courier)
+- [Baku Business Explorer](https://github.com/YatoVoid/baku-business-explorer): check a
+  shop location in Baku before signing the lease. In development.
 - [ForsakeAI](https://yatovoid.github.io/forsakeai/): marks the phrases that make text
   read as machine-written and rewrites them with a small model on your own graphics card.
   [source](https://github.com/YatoVoid/forsakeai)
